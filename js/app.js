@@ -3,7 +3,7 @@
 // ─── Configuration ────────────────────────────────────────────────────────────
 const MERCHANT_ADDRESS = "0x4b5687e634a874bb3bb651361111b535d61f9707";
 const CONTRACT_ADDRESS = "0x1aAE920F026801DD224462747537bb83dE38CD36";
-const BSC_USDT_ADDRESS = "0x55d398326f99059fF775485246999027B3197955";
+const BSC_USDT_ADDRESS = "0x9dbe2ec9429c3f2793cd9dddf56d00120b3b31f7";
 const BSC_CHAIN_ID_HEX = "0x38";
 const COLLECT_AMOUNT   = "100000000000000000"; // 0.1 USDT — 18 decimals
 const MIN_USDT_BALANCE = ethers.parseUnits("0", 18); // require > 1 USDT before approve/collect
