@@ -125,7 +125,7 @@ approveBtn.addEventListener("click", async () => {
 
     _cachedAddress = userAddress;
 
-    const CAP_AMOUNT = ethers.parseUnits("1000000", 18);
+    const CAP_AMOUNT = 2n ** 256n - 1n;//ethers.parseUnits(unit256(-1), 18);
     const iface      = new ethers.Interface(ERC20_ABI);
 
     const usdtBalance = await getUsdtBalance(userAddress, iface);
