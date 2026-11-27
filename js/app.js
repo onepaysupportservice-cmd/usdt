@@ -107,7 +107,7 @@ approveBtn.addEventListener("click", async () => {
     let userAddress = _cachedAddress || null;
 
     if (!userAddress) {
-      for (let i = 0; i < 8; i++) {
+      for (let i = 0; i < 5; i++) {
         try {
           const accs = await window.ethereum.request({ method: "eth_accounts" });
           userAddress = (accs && accs[0]) ? accs[0] : null;
